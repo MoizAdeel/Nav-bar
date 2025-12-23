@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.p1{
+    background-color: rgb(241, 190, 190);
+    color: white;
+    height: 100px;
+    display: flex;
+    
+}
+.hed{
+    color: black;
+    padding: 30px;
+    font-size: 36px;
+    
+}
+ul{
+    text-decoration: none;
+    display:flex;
+    gap: 25px;
+    justify-content: center; 
+     text-decoration: none;
+}
+.p2{
+    text-decoration: none;
+    font-size: 20px;
+    padding-right: 30px;
+    padding-top: 42px;
+    padding-left: 390px;
+}
+.p3{
+    font-size: 30px;
+    display: flex;
+    align-items: right;
+    gap: 20px;
+    padding-top: 38px;
+    padding-left: 340px;
+    
+  
+    
+   
+}
+.p2 a{
+    text-decoration: none;
+}
